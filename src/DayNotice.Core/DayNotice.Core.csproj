@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    DayNotice.Core: 작성툴과 뷰어가 함께 쓰는 규칙 모음 (클래스 라이브러리 → .dll)
+
+    TargetFrameworks(복수형)에 두 개를 적으면 같은 코드를 두 번 빌드한다.
+      net462 : 직원 PC·약국 PC에서 실제로 쓰는 .NET Framework 4.6.2용
+      net8.0 : Windows가 아닌 곳(개발 서버 등)에서 자동 테스트를 돌리기 위한 용도
+  -->
+  <PropertyGroup>
+    <TargetFrameworks>net462;net8.0</TargetFrameworks>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>DayNotice.Core</RootNamespace>
+  </PropertyGroup>
+
+</Project>
