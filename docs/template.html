@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DayPharm_{{제목}}</title>
+    <!--<script src="async\async.js" defer></script>-->
+    <style>
+        .container{
+            background:#ffffff;
+            display: flex;
+            height:100%;
+            width:100%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .item1{
+            width:20%;
+            height:25px;
+        }
+
+        .itemBC {background:white;}
+        .item1 {background:yellow;}
+
+
+        .fontred{color:red;}
+        .fontblue{color:blue;}
+        .fontbold{font-weight: bold;}
+        .fontHeader{font-size: 27px;}
+
+        .w-align-c{display: flex; flex-direction: row;justify-content: center;}
+
+        table{
+            width:200px;
+            margin: auto;
+        }
+
+        table, td, th {
+            border-collapse : collapse;
+            border : 1px solid black;
+        }
+    </style>
+
+
+
+
+</head>
+<body><div style = "padding:10px;">
+    <div class="container" > <span style="font-weight:bold;">
+        <div class="item itemBC w-align-c fontHeader"><span class="fontbold" ><br><p><span style="border-radius: 15px 15px 15px 15px; border: 7px solid rgb(226, 13, 6); padding: 10px 10px 10px 10px; color: #f34c47;
+        color:black;">{{제목}}</span></p><br></span></div>
+        <div class="item item1">
+            <span sytle="background-color:yellow">게시일 : {{게시일}} </span><br><br></div>
+       <p>
+        <br> <font size="4">
+            <br><span style="color:{{안내문구색}};">{{안내문구}} </span>
+           <br><br>
+           {{본문}}
+           {{첨부목록}}
+
+
+         <br><br>
+    </p>
+
+
+    </font>
+
+        <br>
+        <br>
+        </p>
+        </span>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
