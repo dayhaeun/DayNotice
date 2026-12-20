@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script src="tinymce/tinymce.min.js"></script>
+<style>html, body { margin:0; height:100%; }</style>
+</head>
+<body>
+<textarea id="editor"></textarea>
+<script>
+tinymce.init({
+  selector: '#editor',          // 위 textarea를 에디터로 바꾼다
+  license_key: 'gpl',           // GPL로 쓴다는 표시
+  height: '100%',               // 창 높이에 맞춤
+  menubar: false,               // 위쪽 메뉴 줄 숨김 (도구 모음만)
+  plugins: 'image lists',
+  plugins: 'image lists table link code',
+  toolbar: 'undo redo | fontsize | bold italic underline strikethrough | forecolor backcolor | alignleft aligncenter alignright | bullist numlist outdent indent | table image link hr | removeformat code',
+  toolbar_mode: 'wrap',
+  content_style: 'body { font-family: "맑은 고딕", sans-serif; font-size: 18px; }',
+  branding: false,              // 아래쪽 TinyMCE 로고 숨김
+  promotion: false              // 유료 업그레이드 버튼 숨김
+});
+</script>
+</body>
+</html>

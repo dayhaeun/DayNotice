@@ -43,6 +43,7 @@
             this.webEditor.Size = new System.Drawing.Size(1198, 753);
             this.webEditor.TabIndex = 0;
             this.webEditor.ZoomFactor = 1D;
+            this.webEditor.Click += new System.EventHandler(this.webEditor_Click);
             // 
             // NoticeEditForm
             // 
