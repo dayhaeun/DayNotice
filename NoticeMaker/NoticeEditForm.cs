@@ -17,9 +17,11 @@ namespace NoticeMaker
             InitializeComponent();
         }
 
-        private void NoticeEditForm_Load(object sender, EventArgs e)
+        private async void NoticeEditForm_Load(object sender, EventArgs e)
         {
-
+            await webEditor.EnsureCoreWebView2Async(); // 웹뷰2 준비
+            webEditor.NavigateToString("<h1>안녕하세요</h1>");
         }
+
     }
 }

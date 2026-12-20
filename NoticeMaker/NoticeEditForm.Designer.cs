@@ -28,22 +28,40 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.webEditor = new Microsoft.Web.WebView2.WinForms.WebView2();
+            ((System.ComponentModel.ISupportInitialize)(this.webEditor)).BeginInit();
             this.SuspendLayout();
+            // 
+            // webEditor
+            // 
+            this.webEditor.AllowExternalDrop = true;
+            this.webEditor.CreationProperties = null;
+            this.webEditor.DefaultBackgroundColor = System.Drawing.Color.White;
+            this.webEditor.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.webEditor.Location = new System.Drawing.Point(0, 0);
+            this.webEditor.Name = "webEditor";
+            this.webEditor.Size = new System.Drawing.Size(1198, 753);
+            this.webEditor.TabIndex = 0;
+            this.webEditor.ZoomFactor = 1D;
             // 
             // NoticeEditForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1198, 753);
+            this.Controls.Add(this.webEditor);
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "NoticeEditForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "새 공지 작성";
             this.Load += new System.EventHandler(this.NoticeEditForm_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.webEditor)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
+
+        private Microsoft.Web.WebView2.WinForms.WebView2 webEditor;
     }
 }
