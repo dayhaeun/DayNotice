@@ -1,9 +1,12 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4DB624C2-0046-4B6E-9FAC-69E6D53FAFFF}"
+	ProjectSection(SolutionItems) = preProject
+		DXItem.cs = DXItem.cs
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayNotice.Core", "src\DayNotice.Core\DayNotice.Core.csproj", "{91DE9583-BB7E-4349-A294-D7B0365274E9}"
 EndProject
