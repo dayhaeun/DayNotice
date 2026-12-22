@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.webEditor = new Microsoft.Web.WebView2.WinForms.WebView2();
+            this.btnGetHtml = new DevExpress.XtraEditors.SimpleButton();
             ((System.ComponentModel.ISupportInitialize)(this.webEditor)).BeginInit();
             this.SuspendLayout();
             // 
@@ -45,11 +46,22 @@
             this.webEditor.ZoomFactor = 1D;
             this.webEditor.Click += new System.EventHandler(this.webEditor_Click);
             // 
+            // btnGetHtml
+            // 
+            this.btnGetHtml.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnGetHtml.Location = new System.Drawing.Point(0, 0);
+            this.btnGetHtml.Name = "btnGetHtml";
+            this.btnGetHtml.Size = new System.Drawing.Size(1198, 34);
+            this.btnGetHtml.TabIndex = 1;
+            this.btnGetHtml.Text = "내용 확인";
+            this.btnGetHtml.Click += new System.EventHandler(this.btnGetHtml_Click);
+            // 
             // NoticeEditForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1198, 753);
+            this.Controls.Add(this.btnGetHtml);
             this.Controls.Add(this.webEditor);
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "NoticeEditForm";
@@ -64,5 +76,6 @@
         #endregion
 
         private Microsoft.Web.WebView2.WinForms.WebView2 webEditor;
+        private DevExpress.XtraEditors.SimpleButton btnGetHtml;
     }
 }
